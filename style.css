@@ -1,0 +1,40 @@
+.seccion-hero {
+    display: flex;
+    flex-direction: column; /* Cambia de fila a columna */
+    align-items: center;    /* Centra los bloques verticalmente */
+    text-align: center;
+}
+
+.seccion-hero {
+    display: flex;
+    justify-content: space-between; /* Separa los bloques al extremo */
+    align-items: center;            /* Alineación vertical centrada */
+    gap: 40px;
+    width: 90%;                     /* Ocupa casi todo el ancho */
+    margin: 20px auto;
+    padding: 20px;
+}
+
+.contenido-texto {
+    flex: 2;                        /* Ocupa más espacio (proporción 2) */
+}
+
+.contenido-imagen {
+    flex: 1;                        /* Ocupa menos espacio (proporción 1) */
+}
+
+.placeholder-img {
+    width: 100%;
+    height: 250px;
+    background-color: #e2e8f0;
+    border: 3px dashed #cbd5e1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.imagen-adaptable {
+    max-width: 100%;  /* Evita que la imagen se salga de su contenedor */
+    height: auto;     /* Mantiene la proporción original */
+    border-radius: 15px; /* Opcional: para que combine con tu diseño de bordes redondeados */
+}
